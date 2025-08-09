@@ -1,0 +1,7 @@
+"Hack UTA is a hackathon organized by the ACM organization of The University of Texas at Arlington.",
+"Hack UTA is scheduled on February 20th, 2025, in CSE department University of Texas at Arlington",
+"Hack UTA is sponsored by Apple, Meta, Google, and Microsoft.",
+"The winner of Hack UTA is awarded with an internship at META.",
+"The runner-up of Hack UTA is awarded with an internship at Google.",
+"The 3rd place is awarded with a $500 cash prize.",
+"There is no rewards just for participation but everyone can get goodies from the sponsors."
